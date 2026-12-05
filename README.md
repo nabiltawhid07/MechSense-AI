@@ -15,6 +15,12 @@ The platform aims to provide factory managers and maintenance teams with a centr
 
 Our long-term vision is to incorporate AI-driven insights to help identify recurring machine failures and support predictive maintenance decisions.
 
+
+## 🎯 Vision
+
+To make industrial maintenance smarter, more organized, and data-driven by helping manufacturing facilities minimize machine downtime and maximize operational productivity.
+
+
 ## 🚨 Problem Statement
 
 Manufacturing industries frequently experience unexpected machine breakdowns, resulting in production delays, operational inefficiencies, and financial losses.
@@ -60,7 +66,6 @@ By bringing machine records, breakdown reports, downtime analytics, and maintena
 
 
 
-*Additional technologies for backend, database, and AI integration may be introduced in future development.*
 
 ## 🖥️ Project Preview
 
@@ -88,13 +93,17 @@ A web-based dashboard designed to provide an organized overview of industrial ma
 
 ## 👥 Team
 
-**Team Triovate**
+***Team Triovate***
 
-Project: MechSense AI
+**Members:**
 
-## 🎯 Vision
+1. Nabil Tawhid Ahmed
 
-To make industrial maintenance smarter, more organized, and data-driven by helping manufacturing facilities minimize machine downtime and maximize operational productivity.
+2. Mohammad Rafiad Amin
+
+3. Anisa Tahmin
+
+
 
 ---
 
