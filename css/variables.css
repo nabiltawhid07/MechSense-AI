@@ -1,0 +1,10 @@
+:root{
+  --navy:#10223a; --navy-2:#1a3354; --steel:#2f6fb0; --steel-soft:#e6eef8;
+  --bg:#f1f4f8; --card:#ffffff; --line:#dde4ed;
+  --text:#16212f; --muted:#5d6b7d;
+  --ok:#1f9254; --ok-soft:#e3f4eb;
+  --warn:#b97a06; --warn-soft:#fbf0d9;
+  --bad:#c93434; --bad-soft:#fbe6e6;
+  --radius:10px; --sidebar-w:240px;
+  --font:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
