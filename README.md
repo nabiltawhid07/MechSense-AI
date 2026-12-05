@@ -54,6 +54,12 @@ By bringing machine records, breakdown reports, downtime analytics, and maintena
 | Git & GitHub | Version control and collaboration |
 | Vercel | Frontend deployment |
 
+## 🛠️ System Architecture
+<img width="1146" height="825" alt="image" src="https://github.com/user-attachments/assets/76f939f0-e0a1-4483-bc64-f38fa379913a" />
+
+
+
+
 *Additional technologies for backend, database, and AI integration may be introduced in future development.*
 
 ## 🖥️ Project Preview
